@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-- 💼 Senior Frontend Developer with **5+ years of experience**
+- 💼 Senior Frontend Developer with **6+ years of experience**
 - ⚡ Main stack: **Vue.js, React, TypeScript, JavaScript, Node.js**
 - 🏗️ Interested in **Feature-Sliced Design, Microfrontends, Clean Architecture**
 - 🌍 Open to **remote opportunities / relocation**
