@@ -17,11 +17,6 @@
 
 ---
 
-## 👀 Frontend dependencies radar here:   
-https://t.me/deps_radar
-
----
-
 ## 📈 GitHub Stats
 
 <p>
